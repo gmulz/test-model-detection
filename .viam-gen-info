@@ -1,0 +1,13 @@
+{
+  "module_name": "test-model-detection",
+  "namespace": "grant-dev",
+  "language": "go",
+  "resource_type": "component",
+  "resource_subtype": "generic",
+  "model_name": "test",
+  "enable_cloud_build": true,
+  "initialize_git": false,
+  "generator_version": "0.1.0",
+  "generated_on": "2025-11-19T17:16:20.756915Z",
+  "module_readme_link": "README.md"
+}

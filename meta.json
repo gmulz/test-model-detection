@@ -1,0 +1,18 @@
+{
+  "$schema": "https://dl.viam.dev/module.schema.json",
+  "module_id": "grant-dev:test-model-detection",
+  "visibility": "public",
+  "url": "https://github.com/gmulz/test-model-detection",
+  "description": "Modular generic component: test",
+
+  "applications": null,
+  "markdown_link": "README.md",
+  "entrypoint": "bin/test-model-detection",
+  "first_run": "",
+  "build": {
+    "build": "make module.tar.gz",
+    "setup": "make setup",
+    "path": "module.tar.gz",
+    "arch": ["linux/amd64", "linux/arm64", "darwin/arm64", "windows/amd64"]
+  }
+}
